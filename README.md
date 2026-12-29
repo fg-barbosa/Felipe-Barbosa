@@ -1,50 +1,38 @@
-Hi, I'm Felipe Barbosa!
+# Hi, I'm Felipe Barbosa! 👋
 
-Aspiring Backend Developer | Systems Analysis and Development Student | IT Support Analyst
+**IT Support Analyst · ADS Student · Aspiring Backend Developer**
 
-I'm a technology professional based in Brazil, currently working in Level 1 IT support while building my career in backend software development.
+I'm a technology professional based in Brazil. I work in Level 1 IT support and enjoy troubleshooting, learning how networks and systems work, and building practical software with Python.
 
-I'm interested in building APIs, working with databases, automating tasks and developing practical software solutions. My experience in technical support has helped me develop problem-solving, troubleshooting and analytical skills.
+## What I'm learning
 
-Tech Stack
+| Area | Technologies |
+| --- | --- |
+| Programming | Python |
+| Backend | Flask, REST APIs, SQL, MySQL |
+| Networking | MikroTik / RouterOS, PPPoE, routing, OSPF |
+| Tools | Git, GitHub, Docker, automated testing |
 
-Current skills
+## Featured project
 
-Python · Git · GitHub
+### [Inventory Management System](https://github.com/fg-barbosa/Controle-de-Estoque)
 
-Currently learning
+A Python inventory application with a Flask web interface and a command-line interface.
 
-SQL · Flask · Docker
+- Register, list and search products through the web interface.
+- Update and remove products, and manage stock movements through the terminal.
+- Validate inputs and test business rules with `unittest`.
+- Test a MySQL connection and persistent product insertion using a separate module.
 
-Featured Project
+**Status:** Work in progress. Full database integration is not yet complete.
 
-[Inventory Management System — Controle de Estoque](https://github.com/fg-barbosa/Controle-de-Estoque)
+## Current focus
 
-An inventory management application developed in Python, with a Flask web interface and a command-line interface.
+- Building practical backend applications and REST APIs.
+- Improving Python, SQL, testing and Docker skills.
+- Developing network troubleshooting and routing knowledge.
+- Improving my English for international professional opportunities.
 
-Technologies: Python, Flask, MySQL, HTML, CSS and unittest.
-
-\- Product registration, listing and search through the web interface.  
-\- Product updates, removal and stock movements through the terminal.  
-\- Input validation and automated tests for business rules and web functionality.  
-\- MySQL connection and product insertion module implemented; full database integration is in progress.
-
-Status: In development.
-
-What I'm focusing on
-
-\- Improving my Python programming skills and SQL knowledge.  
-\- Building REST APIs and backend applications with Flask.  
-\- Learning Docker, automated testing and software architecture fundamentals.  
-\- Developing practical projects with clean, maintainable code.  
-\- Improving my English for international professional opportunities.
-
-Career Goals
-
-I'm looking for opportunities as a Junior Backend Developer, Junior Python Developer or Software Development Trainee, where I can contribute, learn from experienced developers and grow as a software professional.
-
-Contact
+## Contact
 
 [Email](mailto:fgbarbosa2002@gmail.com)
-
-<!-- Add your LinkedIn profile when available. -->
